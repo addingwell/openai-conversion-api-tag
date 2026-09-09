@@ -1,0 +1,5 @@
+homepage: "https://www.addingwell.com"
+documentation: "https://docs.addingwell.com/openai-capi"
+versions:
+  - sha: 7a4b8a7911e84ce8611381f25a77061d57561081
+    changeNotes: Initial commit
