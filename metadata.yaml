@@ -1,5 +1,7 @@
 homepage: "https://www.addingwell.com"
 documentation: "https://docs.addingwell.com/openai-capi"
 versions:
+  - sha: c220226518358c35674548783f2a4a2f43a65f86
+    changeNotes: Send a User-Agent header on Conversions API requests.
   - sha: 7a4b8a7911e84ce8611381f25a77061d57561081
     changeNotes: Initial commit
