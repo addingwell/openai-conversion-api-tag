@@ -525,6 +525,8 @@ const createRegex = require('createRegex');
 
 const API_ENDPOINT = 'https://bzr.openai.com/v1/events';
 const INTEGRATION_SOURCE = 'addingwell_sgtm';
+// Identifies the tag to the Cloudflare bot protection in front of bzr.openai.com.
+const USER_AGENT = 'Addingwell-sGTM-OpenAI-CAPI/1.0 (+https://www.addingwell.com)';
 const OPPREF_COOKIE = '__oppref';
 const FP_OPPREF_COOKIE = 'FPOPPREF';
 const OBREF_COOKIE = '__obref';
@@ -726,7 +728,8 @@ sendHttpRequest(apiEndpoint, (statusCode, headers, body) => {
 }, {
   headers: {
     'Content-Type': 'application/json',
-    'Authorization': 'Bearer ' + data.apiKey
+    'Authorization': 'Bearer ' + data.apiKey,
+    'User-Agent': USER_AGENT
   },
   method: 'POST'
 }, JSON.stringify(eventRequest));
